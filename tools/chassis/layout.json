@@ -1,0 +1,151 @@
+{
+ "name": "Resonz",
+ "cells": [
+  {
+   "par": "Center",
+   "c": 0,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Span",
+   "c": 0,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Filters",
+   "c": 0,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Resonance",
+   "c": 0,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Curve",
+   "c": 1,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Random",
+   "c": 1,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Retune",
+   "c": 1,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Slide",
+   "c": 1,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Stereo",
+   "c": 2,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Tilt",
+   "c": 2,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Drive",
+   "c": 2,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Scale",
+   "c": 2,
+   "r": 3,
+   "switch": false,
+   "steps": 6
+  },
+  {
+   "par": "Wander",
+   "c": 3,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Glide",
+   "c": 3,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Mix",
+   "c": 3,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Level",
+   "c": 3,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  }
+ ],
+ "colours": [
+  [
+   62,
+   190,
+   142
+  ],
+  [
+   172,
+   146,
+   226
+  ],
+  [
+   236,
+   180,
+   70
+  ]
+ ],
+ "print": [
+  "resonator bank",
+  "Filter",
+  "three ringing peaks on one line",
+  "Center / Span",
+  [
+   "Bank",
+   "Motion",
+   "Tone"
+  ],
+  {},
+  [
+   "Curve",
+   "Drive",
+   "Tilt"
+  ]
+ ]
+}

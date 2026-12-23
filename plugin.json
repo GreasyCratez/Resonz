@@ -1,0 +1,47 @@
+{
+  "name": "Resonz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Rsnz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "RESONZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Center"
+    },
+    {
+      "parameter": 2,
+      "label": "Span"
+    },
+    {
+      "parameter": 13,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Reso"
+    },
+    {
+      "parameter": 3,
+      "label": "Filters"
+    },
+    {
+      "parameter": 6,
+      "label": "Random"
+    }
+  ],
+  "file32": "VST/resonz-arm32.so",
+  "file64": "VST/resonz-arm64.so",
+  "description": "A bank of up to 32 resonators for sound design: drums turn into chimes, noise into chords. An XY pad for the centre and span of the bank, a curve for how the resonators are spaced, six scales, random retuning at a rate you set, stereo spread and tilt.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

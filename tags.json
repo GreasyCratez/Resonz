@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "resonz",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": [
+    "resonator",
+    "filter-bank",
+    "modal",
+    "bells",
+    "sound-design",
+    "experimental",
+    "morphing",
+    "random"
+  ],
+  "clap": [
+    "audio-effect",
+    "filter",
+    "stereo"
+  ],
+  "vst3": "Fx|Filter"
+}
